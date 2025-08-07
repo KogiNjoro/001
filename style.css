@@ -1,0 +1,25 @@
+.red{
+    color: aliceblue;
+    background-color:red;
+    text-align: center;
+     height: 50px;
+     
+}
+.Center{
+    text-align: center;
+}
+.brown{
+    background-color: blanchedalmond;
+    text-align: center;
+}
+.no{
+border-collapse: collapse;
+     width: 50%;
+     border: solid black;
+}
+.ty{
+    border: 5px solid red;
+    border-top: none;
+    margin: 50px;
+    padding: 20px;
+}
